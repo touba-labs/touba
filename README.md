@@ -366,6 +366,9 @@ and the contributor workflow in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Community
 
+- **Community channels.** Follow Touba Labs on [LinkedIn](https://www.linkedin.com/company/touba-labs/),
+  [YouTube](https://youtube.com/@toubalabs) and [TikTok](https://www.tiktok.com/@touba.labs/),
+  or join the discussion on [Discord](https://discord.gg/Td2eWZaS5Y).
 - **Contributing.** Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change.
 - **Feedback.** Open a GitHub issue as described in [FEEDBACK.md](FEEDBACK.md), or write to
   [contact@touba-labs.com](mailto:contact@touba-labs.com) for access-independent feedback.
