@@ -38,6 +38,14 @@ those capabilities require, and where execution must wait for a human decision.
 Programs use the `.tb` extension and compile to **AIR**, the intermediate
 representation executed by the runtime.
 
+## Touba in 2 minutes
+
+An English demo (1 min 56 s) follows a fictional customer refund through
+declared tool access, human approval, refusals and the execution trace.
+No real payment is made.
+
+https://github.com/user-attachments/assets/b144bc14-3c13-4dd8-ab55-c1d9e0fa799e
+
 <p align="center">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/cli-demo-dark-narrow.svg">
