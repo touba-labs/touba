@@ -49,6 +49,9 @@ https://github.com/user-attachments/assets/b144bc14-3c13-4dd8-ab55-c1d9e0fa799e
 Watch on YouTube: [English](https://youtu.be/ijmirszLCkw) ·
 [Français](https://youtu.be/lXGam3Ryes0).
 
+[Run the support and refunds demo](https://github.com/touba-labs/touba-showcase/tree/showcase/support-refund)
+locally with Touba 1.5.0 and fictional orders.
+
 <p align="center">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/cli-demo-dark-narrow.svg">
